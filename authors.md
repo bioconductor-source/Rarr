@@ -1,0 +1,33 @@
+# Authors and Citation
+
+## Authors
+
+- **Mike Smith**. Author, conceptor.
+  [](https://orcid.org/0000-0002-7800-3848)  
+  Maintainer from 2022 to 2025.
+
+- **Hugo Gruson**. Author, maintainer.
+  [](https://orcid.org/0000-0002-4094-1476)
+
+- **Artür Manukyan**. Contributor.
+
+- **Sharla Gelfand**. Contributor.
+
+- **German Network for Bioinformatics Infrastructure - de.NBI**. Funder.
+  [![ROR](https://raw.githubusercontent.com/ror-community/ror-logos/main/ror-icon-rgb.svg)](https://ror.org/01vmpm840)
+
+## Citation
+
+Source:
+[`DESCRIPTION`](https://github.com/Huber-group-EMBL/Rarr/blob/devel/DESCRIPTION)
+
+Smith M, Gruson H (2026). *Rarr: Read Zarr Files in R*. R package
+version 2.1.20, <https://huber-group-embl.github.io/Rarr/>.
+
+    @Manual{,
+      title = {Rarr: Read Zarr Files in R},
+      author = {Mike Smith and Hugo Gruson},
+      year = {2026},
+      note = {R package version 2.1.20},
+      url = {https://huber-group-embl.github.io/Rarr/},
+    }
